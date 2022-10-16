@@ -41,6 +41,8 @@
 * Draft of requirements is prepared.
 * User scenarios are prepared.
 
+### Tasks
+
 1. `Task: Similar Platforms Investigation`
  `Type: Task`
  `Duration: 1 Hours`
