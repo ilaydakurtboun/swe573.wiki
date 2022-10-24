@@ -58,3 +58,24 @@
 4. `Task: Preparing Wikipage for Requirements and User Scenarios`
 `Type: Documentation`
 `Duration: 1 Hour`
+
+# Week - 3
+### Summary
+* Some similar platforms such as Obsidian, Pocket etc. are investigated.
+* Deciding which screen should be prepared.
+* Designed Register, Login, Main and Own Screens.
+
+### Tasks
+
+1. `Task: Similar Platforms Investigation`
+ `Type: Task`
+ `Duration: 1 Hours`
+
+2. `Task: Deciding Screens`
+`Type: Task`
+`Duration: 1 Hour`
+
+3. `Task: Preparing Wireframes of Selected Screens`
+`Type: Task`
+`Duration: 6 Hour`
+
