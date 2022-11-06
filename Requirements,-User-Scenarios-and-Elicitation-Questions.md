@@ -41,14 +41,10 @@ The first persona is Ilayda. She is a software engineering student at Boğaziçi
 4. Ilayda clicks the like button.
 5. Ilayda clicks the your list section, and see the all posts that she liked.
 ### Scenario – 2
-1.	User lists posts in the SWE573 application.
-2.	User likes a post and clicks the Like button.
-3.	User wants to leave a comment the post and clicks Comment button. Then user writes down his comments and clicks submit.
- ### Scenario – 3
-1.	User creates a post in the SWE573 application.
-2.	User wants to label posts and clicks Settings of the post. Then user select an existent label or creates a new label for the post.
-3.	User wants to group posts. Then user creates a group and move the posts to the group.
-4.	User wants to filter posts according to label or categories.
+The first persona is Ilyada. She is unemployed. She has much time to scroll through different social media platforms. Therefore, she wants to spend her time to some good things withib the social media. She wants to share posts that her saw in one place to keep them as a group. 
+1. Ilayda logs in the SWE573 application.
+2. Ilayda clicks the spaces screen, and creates a new space economic topic.
+3. Ilayda shares the posts from different social media platforms into this space.
 
 # Elicitation Questions
 1.	Which platforms should be supported by this application?
