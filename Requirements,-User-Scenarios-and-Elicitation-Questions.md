@@ -25,12 +25,12 @@ This page contains requirements that can be functional, non-functional, user etc
 * When the user adds a label in create post section, the software shall assign the post to the label. 
 * When the user clicks the button “Submit” in create post section, the software shall create a new post.	
 * When the user wants to find a word related posts and writes the word to search bar, the software shall show the related results.
-When the user wants to add non-existent label to a post, the software shall makes the create label available.
-The system should accept requests.
-The backup of database is recreated for 3 times of a month. 
-The response time of the API requests should not exceed 10 seconds.
-The registration of the platform should be verified by email verification.
-Email or phone number that used for registration should be unique.
+* When the user wants to add non-existent label to a post, the software shall makes the create label available.
+* The system should accept requests.
+* The backup of database is recreated for 3 times of a month. 
+* The response time of the API requests should not exceed 10 seconds.
+* The registration of the platform should be verified by email verification.
+* Email or phone number that used for registration should be unique.
 
 # User Scenarios
 ### Scenario - 1
