@@ -34,10 +34,12 @@ This page contains requirements that can be functional, non-functional, user etc
 
 # User Scenarios
 ### Scenario - 1
-1.	User logs in the SWE573 application.
-2.	User sees a post from other social media platforms, and likes it
-3.	User clicks the share button from that social media application and select Share in SWE573.
-4.	User modifies the posts if he wants and clicks the submit.
+The first persona is Ilayda. She is a software engineering student at Boğaziçi University. She wants to follow up the trend topics in Sofware Engineering Tools. However, she does not have much time to scroll through different social media platforms because of her job and homeworks.
+1. Ilayda logs in the SWE573 application.
+2. Ilayda scrolls the spaces screen, and finds software-related topic.
+3. Ilayda clicks the topic, and see the all related posts.
+4. Ilayda clicks the like button.
+5. Ilayda clicks the your list section, and see the all posts that she liked.
 ### Scenario – 2
 1.	User lists posts in the SWE573 application.
 2.	User likes a post and clicks the Like button.
