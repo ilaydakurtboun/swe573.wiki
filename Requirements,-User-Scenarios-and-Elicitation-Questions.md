@@ -41,7 +41,7 @@ The first persona is Ilayda. She is a software engineering student at Boğaziçi
 4. Ilayda clicks the like button.
 5. Ilayda clicks the your list section, and see the all posts that she liked.
 ### Scenario – 2
-The first persona is Ilyada. She is unemployed. She has much time to scroll through different social media platforms. Therefore, she wants to spend her time to some good things withib the social media. She wants to share posts that her saw in one place to keep them as a group. 
+The second persona is Ilyada. She is unemployed. She has much time to scroll through different social media platforms. Therefore, she wants to spend her time to some good things withib the social media. She wants to share posts that her saw in one place to keep them as a group. 
 1. Ilayda logs in the SWE573 application.
 2. Ilayda clicks the spaces screen, and creates a new space economic topic.
 3. Ilayda shares the posts from different social media platforms into this space.
