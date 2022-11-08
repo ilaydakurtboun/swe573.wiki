@@ -119,7 +119,7 @@
 `Type: Task`
 `Duration: 4 Hours`
 
-7. `Task: Create html templates contains register, login, main and errors page`
+8. `Task: Create html templates contains register, login, main and errors page`
 `Type: Task`
 `Duration: 8 Hours`
 
