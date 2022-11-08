@@ -1,4 +1,4 @@
-Default Screen - Register & Login
+# Default Screen - Register & Login
 ![Screenshot_7](https://user-images.githubusercontent.com/115426763/200192920-a0d27299-ce53-4f8d-8540-fabe34fc7922.png)
 
 # Register Screen
