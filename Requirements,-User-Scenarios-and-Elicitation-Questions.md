@@ -1,5 +1,10 @@
 This page contains requirements that can be functional, non-functional, user etc, user scenarios and elicitation questions.
 
+# Terminology
+* **Software**: In this documentation, software means that the project system.
+* **Post**: In this documentation, post is a combination of link, media, text and platform that the content is coming from.
+* **Space**: In this documentation, space is a general topic that might be related a lot of special topic and that might have posts in it.
+
 # Requirements
 * When the user clicks "Register", the software should open the form of “Register”.
 * If the user wants to create an account with existing email, the software shall give the existing account error.
