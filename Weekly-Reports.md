@@ -79,3 +79,47 @@
 `Type: Task`
 `Duration: 6 Hour`
 
+
+# Week - 4 & 5
+### Summary
+* Prepare Real Design of Register, Login and Main Screens
+* Set up Django Project
+* Set Up Docker & Postgresql.
+* Create User App
+* Implement Django Admin Panel
+* Write Real Requirement Documentation.
+
+### Tasks
+
+1. `Task: Write Real Requirements Documentation`
+`Type: Task`
+`Duration: 2 Hours`
+
+2. `Task: Creating infrastructure of the project`
+ `Type: Task`
+ `Duration: 2 Hours`
+
+3. `Task: Set up django project`
+`Type: Task`
+`Duration: 30 Minutes`
+
+4. `Task: Configure requirements.txt`
+`Type: Task`
+`Duration: 30 Minutes`
+
+5. `Task: Set up django admin panel`
+`Type: Task`
+`Duration: 1 Hours`
+
+6. `Task: Creating user app`
+`Type: Task`
+`Duration: 1 Hours`
+
+7. `Task: Creating user views and urls`
+`Type: Task`
+`Duration: 4 Hours`
+
+7. `Task: Create html templates contains register, login, main and errors page`
+`Type: Task`
+`Duration: 8 Hours`
+
