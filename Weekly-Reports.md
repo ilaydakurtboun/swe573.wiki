@@ -81,6 +81,7 @@
 
 
 # Week - 4 & 5
+**All changes is in the PR: https://github.com/ilaydakurtboun/swe573/pull/27**
 ### Summary
 * Prepare Real Design of Register, Login and Main Screens
 * Set up Django Project
