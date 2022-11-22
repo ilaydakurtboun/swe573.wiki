@@ -124,3 +124,44 @@
 `Type: Task`
 `Duration: 8 Hours`
 
+# Week - 6 & 7
+
+### Summary
+* Prepare Real Design of Feed Page (Space, Posts, Liked Posts,...)
+* Create Feed App
+* Create Models & Views & Urls & HTML Templates of Post & Space & Label 
+* Writing User Unit Tests
+
+### Tasks
+
+1. `Task: Write unit tests for user scenarios`
+`Type: Task`
+`Duration: 1 Hours`
+
+2. `Task: Configure authorization sessions`
+ `Type: Task`
+ `Duration: 1 Hours`
+
+3. `Task: Create Post Model`
+`Type: Task`
+ `Duration: 1 Hours`
+
+4. `Task: Create Post Views and Urls`
+`Type: Task`
+ `Duration: 5 Hours`
+
+5. `Task: Design Post Page`
+`Type: Task`
+`Duration: 10 Hours`
+
+6. `Task: Create Space Model`
+`Type: Task`
+`Duration: 1 Hours`
+
+7. `Task: Create Space Views and Urls`
+`Type: Task`
+`Duration: 5 Hours`
+
+8. `Task: Design Space Page`
+`Type: Task`
+`Duration: 8 Hours`
