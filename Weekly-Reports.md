@@ -165,3 +165,30 @@
 8. `Task: Design Space Page`
 `Type: Task`
 `Duration: 8 Hours`
+
+
+# Week - 8 & 9
+
+### Summary
+* Adding Profile Page
+* Adding Label Attribute to Post (Frontend side)
+* Adding Search Page
+* Deployment to AWS
+
+### Tasks
+
+1. `Task: Adding Profile Page`
+`Type: Task`
+`Duration: 3 Hours`
+
+2. `Task: Adding Label Attribute to Post (Frontend side)`
+ `Type: Task`
+ `Duration: 2,5 Hours`
+
+3. `Task: Adding Search Page`
+`Type: Task`
+ `Duration: 4 Hours`
+
+4. `Task: Deployment to AWS`
+`Type: Task`
+ `Duration: 2 Hours`
