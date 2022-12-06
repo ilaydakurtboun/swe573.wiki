@@ -169,6 +169,8 @@
 
 # Week - 8 & 9
 
+The url of the project is: http://44.201.174.233:8000/
+
 ### Summary
 * Adding Profile Page
 * Adding Label Attribute to Post (Frontend side)
