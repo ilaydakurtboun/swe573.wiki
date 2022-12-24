@@ -8,4 +8,4 @@
 ![Screenshot_12](https://user-images.githubusercontent.com/115426763/200610167-2127f058-84d4-452a-be18-e6bcf47acd8a.png)
 
 # Main Page Screen - Spaces
-![image](https://user-images.githubusercontent.com/115426763/209451241-a29e2e4a-1e36-4219-b017-5e4ff4ac0ce1.png)
+![image](https://user-images.githubusercontent.com/115426763/209452415-84580654-e176-4b5e-ac41-6733b715acb5.png)
